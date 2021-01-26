@@ -2,7 +2,7 @@
 ## **BISCUIT SANDWICH MACHINE** 
 
 
-|SI.No|Roll No.|Name|Usn|
+|SI.No|Roll No.|Name|USN|
 |-----|--------|----|---|
 |1|    |Pritham|01FE20BCV028|
 |2|     |Naveen|01FE20B|
